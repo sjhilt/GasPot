@@ -354,7 +354,7 @@ GasPot.py
 
 ## Stargazers over time
 
-[![Stargazers over time](https://starchart.cc/sjhilt/GasPot.svg)](https://starchart.cc/sjhilt/GasPot)
+[![Star History Chart](https://api.star-history.com/chart?repos=sjhilt/gaspot&type=date&legend=top-left)](https://www.star-history.com/?repos=sjhilt%2Fgaspot&type=date&legend=top-left)
 
 ---
 
